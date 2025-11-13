@@ -1,0 +1,5 @@
+# CMwapeproject4implemeny[updated_PlotTestStudent.java](https://github.com/user-attachments/files/23514324/updated_PlotTestStudent.java)
+[updated_ManagementCompany.java](https://github.com/user-attachments/files/23514325/updated_ManagementCompany.java)[updated_PropertyTestStudent.java](https://github.com/user-attachments/files/23514329/updated_PropertyTestStudent.java)
+[updated_ManagementCompanyTestStudent.java](https://github.com/user-attachments/files/23514328/updated_ManagementCompanyTestStudent.java)
+[updated_Plot.java](https://github.com/user-attachments/files/23514327/updated_Plot.java)
+[updated_Property.java](https://github.com/user-attachments/files/23514326/updated_Property.java)
